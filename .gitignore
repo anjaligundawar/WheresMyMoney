@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+supabase/.temp/
+supabase/.branches/
+.impeccable/review/
+web/.impeccable/review/
+.vercel
